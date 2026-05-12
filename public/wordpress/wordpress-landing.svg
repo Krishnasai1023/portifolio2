@@ -1,0 +1,18 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#0A1020"/>
+  <rect x="80" y="80" width="1040" height="640" rx="36" fill="#111A31" stroke="#F59E0B" stroke-opacity="0.22"/>
+  <rect x="120" y="120" width="960" height="72" rx="20" fill="#1E293B"/>
+  <circle cx="164" cy="156" r="14" fill="#F59E0B"/>
+  <circle cx="204" cy="156" r="14" fill="#38BDF8"/>
+  <circle cx="244" cy="156" r="14" fill="#22C55E"/>
+  <rect x="120" y="226" width="520" height="44" rx="22" fill="#FBBF24" fill-opacity="0.9"/>
+  <rect x="120" y="292" width="430" height="22" rx="11" fill="#E2E8F0" fill-opacity="0.42"/>
+  <rect x="120" y="328" width="350" height="22" rx="11" fill="#E2E8F0" fill-opacity="0.32"/>
+  <rect x="120" y="380" width="220" height="64" rx="18" fill="#F97316"/>
+  <rect x="360" y="380" width="220" height="64" rx="18" fill="#2563EB"/>
+  <rect x="700" y="230" width="320" height="390" rx="28" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.25"/>
+  <rect x="730" y="260" width="260" height="180" rx="22" fill="#F59E0B" fill-opacity="0.18"/>
+  <rect x="730" y="466" width="260" height="24" rx="12" fill="#E2E8F0" fill-opacity="0.3"/>
+  <rect x="730" y="506" width="200" height="18" rx="9" fill="#E2E8F0" fill-opacity="0.24"/>
+  <text x="120" y="590" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700">WordPress Landing Page</text>
+</svg>

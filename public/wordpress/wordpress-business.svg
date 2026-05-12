@@ -1,0 +1,18 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#07111F"/>
+  <rect x="90" y="90" width="1020" height="620" rx="32" fill="#0E1B2E" stroke="#2DD4BF" stroke-opacity="0.25"/>
+  <rect x="130" y="140" width="320" height="64" rx="18" fill="#111C33"/>
+  <rect x="130" y="240" width="500" height="26" rx="13" fill="#5EEAD4" fill-opacity="0.78"/>
+  <rect x="130" y="285" width="420" height="18" rx="9" fill="#CBD5E1" fill-opacity="0.45"/>
+  <rect x="130" y="320" width="360" height="18" rx="9" fill="#CBD5E1" fill-opacity="0.38"/>
+  <rect x="130" y="380" width="170" height="54" rx="16" fill="#38BDF8"/>
+  <rect x="320" y="380" width="160" height="54" rx="16" fill="#1D4ED8"/>
+  <rect x="700" y="150" width="300" height="430" rx="28" fill="#111C33" stroke="#60A5FA" stroke-opacity="0.2"/>
+  <rect x="735" y="185" width="230" height="28" rx="14" fill="#38BDF8" fill-opacity="0.8"/>
+  <rect x="735" y="235" width="230" height="18" rx="9" fill="#E2E8F0" fill-opacity="0.35"/>
+  <rect x="735" y="270" width="230" height="18" rx="9" fill="#E2E8F0" fill-opacity="0.25"/>
+  <rect x="735" y="320" width="230" height="120" rx="22" fill="#22C55E" fill-opacity="0.18" stroke="#22C55E" stroke-opacity="0.3"/>
+  <circle cx="845" cy="505" r="34" fill="#F59E0B" fill-opacity="0.92"/>
+  <circle cx="940" cy="505" r="34" fill="#F97316" fill-opacity="0.92"/>
+  <text x="130" y="585" fill="#E2E8F0" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700">WordPress Business Website</text>
+</svg>
